@@ -34,18 +34,33 @@ keywords:
 
 - Canyons
 
-![A canyon on a planet's surface|md](/assets/images/features/planet-canyon.png)
+![A canyon on a planet's surface|md](/assets/images/features/planet-canyon.jpg)
 
 - Volcanoes and lava flows
 
-![A volcano and its lava flow|md](/assets/images/features/planet-volcano.png)
+![A volcano and its lava flow|md](/assets/images/features/planet-volcano.jpg)
 
 - Mountains
 
-![Mountain relief on the horizon|half](/assets/images/features/planet-mountains-relief.png)
+![Mountain relief on the horizon|half](/assets/images/features/planet-mountains.jpg)
 ![A truck at the foot of the mountains|half](/assets/images/features/planet-mountains-road.png)
 
 - Automatically generated roads, bridges and tunnels
+- Planetary weather: wind, dust storms and dust walls, thunderstorms, whirlwinds
+
+![A dust storm front|half](/assets/images/project/dust-storm-wall.jpg)
+![A dust storm and its lightning|half](/assets/images/project/dust-storm-lightning.jpg)
+
+## Villages and interiors
+
+- ARES mining villages laid on the terrain
+
+![A mining village from the sky|md](/assets/images/features/village-aerial.jpg)
+
+- Container homes you can walk into
+
+![The container homes of a village|half](/assets/images/features/village-homes.jpg)
+![Inside a container home|half](/assets/images/features/interior-container-home.jpg)
 
 ## Atmosphere, sky and light
 
@@ -60,7 +75,7 @@ keywords:
 - Moonlight with phase, elevation and extinction
 - Day/night terminator
 
-![Planet atmosphere seen from orbit|md](/assets/images/features/atmosphere-orbit.png)
+![Planet atmosphere seen from orbit|md](/assets/images/features/planet-from-orbit.jpg)
 
 ## Orbital station
 
@@ -86,6 +101,9 @@ keywords:
 - Rotate a carried object with the mouse wheel or freely on all axes
 - Footstep sounds per surface family, read from the material
 - EVA
+- Character creator
+
+![The character creator|md](/assets/images/features/character-creator.jpg)
 
 ## Vehicles
 
@@ -100,6 +118,13 @@ keywords:
 - 3D screen dashboard: live speed, RPM and load
 - Rear-view mirrors and reversing camera
 - Physically simulated T1 engines: performance is derived from the installed engines
+
+![A truck and its T1 engine module|md](/assets/images/features/truck-engine-t1.jpg)
+
+- Damage and deformation: the body dents and breaks in a crash
+
+![Two crashed trucks with dented bodies|md](/assets/images/features/truck-crash-damage.jpg)
+
 - Replicated suspension
 - Tyre sounds per surface
 
@@ -127,6 +152,11 @@ keywords:
 
 ## Interface, settings and localization
 
+- Wrist DataPad: home, profile, economy, properties, missions, navigation, social
+- ARES missions, among them repairing the villages' infrastructure
+
+![The DataPad's navigation map|md](/assets/images/features/datapad-navigation.jpg)
+
 - "Scene" menu
 
 ![The main menu on its 3D scene|md](/assets/images/features/menu-scene.png)
@@ -141,7 +171,7 @@ keywords:
 - Proximity VOIP
 - Game launcher: Live universe and test universe
 
-![DyingStar launcher|md](/assets/images/features/launcher.png)
+![DyingStar launcher|md](/assets/images/features/launcher.jpg)
 
 ## Code quality
 
@@ -159,3 +189,14 @@ keywords:
 - Godot editor plugin to import/export server props
 - Blender editor plugin to manage the shared PBR library
 - In-game video recorder (F6 key)
+- Avon: an in-game level design sandbox, to build together and live
+
+![Avon's building tool|md](/assets/images/features/avon-level-design.jpg)
+
+- Nova: the Godot editor panel that dresses a planet's biomes
+
+![The Nova panel in the Godot editor|md](/assets/images/features/nova-editor.jpg)
+
+- Asset TurnTable: every 3D model checked in the game's light before it goes in
+
+![A truck in the Asset TurnTable|md](/assets/images/features/asset-turntable.jpg)
