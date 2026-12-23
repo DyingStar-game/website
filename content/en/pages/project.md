@@ -20,6 +20,21 @@ keywords:
 
 ## The Project
 
+<Carousel align="left">
+![A corundum plateau, split by a crevasse](/assets/images/project/corundum-plateau.jpg)
+![Rocks in the setting sun](/assets/images/project/rocks-at-sunset.png)
+![The stone desert](/assets/images/project/stone-desert.jpg)
+![The dark massifs](/assets/images/project/dark-massifs.jpg)
+![Shore cliffs above a sea of dust](/assets/images/project/shore-cliffs.jpg)
+![Sunrise seen from orbit](/assets/images/features/atmosphere-orbit.png)
+![A station in orbit](/assets/images/features/orbital-station.png)
+![A volcanic eruption](/assets/images/project/volcano-eruption.jpg)
+![A dust storm front](/assets/images/project/dust-storm-wall.jpg)
+![A dust storm and its lightning](/assets/images/project/dust-storm-lightning.jpg)
+![The wind farm at dusk](/assets/images/project/wind-farm-at-dusk.jpg)
+![The truck at the ARES depot](/assets/images/project/truck-ares-depot.jpg)
+</Carousel>
+
 We, gamers, dreamers, and space explorers, are joining forces to create something unique:
 **the first space simulation game, created by the community, for the community.**
 
@@ -32,6 +47,8 @@ A transparent universe.
 A universe built on passion, talent, and collaboration.
 
 Our goal: to create, together, the ultimate space game, an open, living, and evolving world, built collectively on the principles of open source, participatory democracy, and artistic integrity.
+
+<div className="clear-both" />
 
 ## Game Description
 

@@ -1,3 +1,4 @@
+import { MdxCarousel } from "@components/DS/carousel/mdxCarousel";
 import { rehypePlugins, remarkPlugins } from "@feat/markdown/markdown.config";
 import { MdxImage } from "@feat/markdown/mdxImage";
 import { MdxLink } from "@feat/markdown/mdxLink";
@@ -14,6 +15,8 @@ const MdxComponent: MDXComponents = {
   // ![alt](src), ![alt|md](src) or ![alt|sm](src)
   img: MdxImage,
   a: MdxLink,
+  // <Carousel> around markdown images
+  Carousel: MdxCarousel,
 };
 
 export const ServerMdx = (props: ServerMdxProps) => {

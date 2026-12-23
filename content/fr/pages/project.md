@@ -20,6 +20,21 @@ keywords:
 
 ## Le projet
 
+<Carousel align="left">
+![Un plateau de corindon, entaillé par une crevasse](/assets/images/project/corundum-plateau.jpg)
+![Rochers au soleil couchant](/assets/images/project/rocks-at-sunset.png)
+![Le désert de pierre](/assets/images/project/stone-desert.jpg)
+![Les massifs sombres](/assets/images/project/dark-massifs.jpg)
+![Les falaises de rive au-dessus d'une mer de poussière](/assets/images/project/shore-cliffs.jpg)
+![Le lever de l'étoile vu depuis l'orbite](/assets/images/features/atmosphere-orbit.png)
+![Une station en orbite](/assets/images/features/orbital-station.png)
+![Une éruption volcanique](/assets/images/project/volcano-eruption.jpg)
+![Un front de tempête de poussière](/assets/images/project/dust-storm-wall.jpg)
+![Un orage de poussière et sa foudre](/assets/images/project/dust-storm-lightning.jpg)
+![Le parc d'éoliennes au crépuscule](/assets/images/project/wind-farm-at-dusk.jpg)
+![Le camion au dépôt ARES](/assets/images/project/truck-ares-depot.jpg)
+</Carousel>
+
 Nous, joueurs, rêveurs et explorateurs de l'espace, nous unissons pour créer quelque chose d'unique:
 **le premier jeu de simulation spatiale, créé par la communauté, pour la communauté.**
 
@@ -32,6 +47,8 @@ Un univers transparent.
 Un univers fait de passion, de talent et de collaboration.
 
 Notre objectif: créer, ensemble, le jeu spatial ultime, un monde ouvert, vivant et évolutif, construit collectivement sur les principes de l'open source, de la démocratie participative et de l'intégrité artistique.
+
+<div className="clear-both" />
 
 ## Description du jeu
 
