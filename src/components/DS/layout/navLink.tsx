@@ -10,6 +10,9 @@ import type { VariantProps } from "class-variance-authority";
 import { useLocale, useTranslations } from "next-intl";
 import { usePathname } from "next/navigation";
 
+// Narrower padding on small desktops, so the seven French labels fit on one row at 1280px.
+const NAV_ITEM_PADDING = "xl:px-3 2xl:px-6";
+
 type NavLinkProps = {
   link: NavigationLink;
   variant?: VariantProps<typeof buttonVariants>["variant"];
@@ -40,9 +43,15 @@ const NavLink = ({
           variant={variant}
           size={size}
           indicator={indicator}
-          className={cn(isActive(link.href()) && "active")}
+          className={cn(NAV_ITEM_PADDING, isActive(link.href()) && "active")}
         >
-          <Link href={link.href()}>{t(link.label)}</Link>
+          {link.target === "_blank" ? (
+            <a href={link.href()} target="_blank" rel="noopener noreferrer">
+              {t(link.label)}
+            </a>
+          ) : (
+            <Link href={link.href()}>{t(link.label)}</Link>
+          )}
         </Button>
       ) : (
         <Typography
@@ -50,6 +59,7 @@ const NavLink = ({
           aria-disabled
           className={cn(
             buttonVariants({ variant, size }),
+            NAV_ITEM_PADDING,
             isActive(link.href()) && "active",
           )}
         >

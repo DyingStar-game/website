@@ -13,6 +13,7 @@ const FOOTER_LINKS: NavigationLinksGroups = [
       LINKS.Project.Project,
       LINKS.Project.Features,
       LINKS.Project.Contribute,
+      LINKS.Project.DeveloperDocs,
     ],
   },
   {

@@ -72,6 +72,12 @@ export const LINKS = {
       false,
     ),
     Changelog: createLink("/changelog", "Links.Project.Changelog"),
+    DeveloperDocs: createLink(
+      "https://developer.dyingstar-game.com/",
+      "Links.Project.DeveloperDocs",
+      { target: "_blank" },
+      false,
+    ),
     Features: createLink("/features", "Links.Project.Features"),
     Roadmap: createLink("/roadmap", "Roadmap", { disabled: true }, false),
     Project: createLink("/project", "Links.Project.Project", {}, false),
