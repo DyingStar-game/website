@@ -41,7 +41,7 @@ DyingStar est un jeu de simulation spatiale, avec un gameplay immersif et un uni
 
 ### Quel moteur de jeu utilisez-vous ?
 
-- Nous utilisons actuellement la version 4.6 du moteur [Godot](https://godotengine.org/). Ce moteur est open-source, accessible à tous, et dispose d’une documentation de qualité. Nous utilisons une version recompilées en double précision.
+- Nous utilisons actuellement la version 4.8 du moteur [Godot](https://godotengine.org/). Ce moteur est open-source, accessible à tous, et dispose d’une documentation de qualité. Nous utilisons une version recompilée par nos soins en double précision, avec nos propres correctifs.
 
 ### Pourquoi ne pas utiliser Unity ou Unreal Engine ?
 
@@ -58,9 +58,10 @@ DyingStar est un jeu de simulation spatiale, avec un gameplay immersif et un uni
 
 - Vous pouvez rejoindre notre [serveur Discord](https://discord.gg/K4a2mwwBAM) pour échanger avec les contributeurs et les responsables de chaque pôle.  
   Des tâches ou des sessions de formation peuvent être proposées selon votre profil.  
-  Vous pouvez également consulter la page [contribution](/fr/contribute) pour en savoir plus.
+  Vous pouvez également consulter la page [contribution](/fr/contribute) pour en savoir plus.  
+  Toute la documentation technique (installation, outils, organisation du code, guides par métier) est sur le [site développeur](https://developer.dyingstar-game.com/).
 
 ### Peut-on déjà jouer au jeu ?
 
-- Le jeu n'est pas prêt pour la production. Depuis juin 2026, les serveurs de tests sont en ligne et vous pouvez jouer (on utilise le launcher pour ça). Nous organisons régulièrement des grosses sessions de test afin d’évaluer nos technologies et notre contenu.  
-  Ces sessions sont annoncées sur le [serveur Discord](https://discord.gg/K4a2mwwBAM) ainsi que dans les actualités du projet.
+- Oui. Depuis le 18 décembre 2026, le jeu est en ligne en version **alpha** sur l'univers **Universe** : on y joue avec le [launcher](/fr/play). Le jeu reste en plein développement, il évolue (et casse parfois) d'une version à l'autre.  
+  L'univers **Universe Testing** sert à essayer les nouveautés avant leur arrivée sur Universe. Nous y organisons régulièrement des grosses sessions de test, annoncées sur le [serveur Discord](https://discord.gg/K4a2mwwBAM) ainsi que dans les actualités du projet.
