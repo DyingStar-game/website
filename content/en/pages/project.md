@@ -53,7 +53,7 @@ DyingStar is a space simulation game with immersive gameplay and a narrative uni
 
 ### How can I join the project and where should I start?
 
-- You can join the [Discord server](https://discord.gg/K4a2mwwBAM) to chat with contributors and the leads of each team. Tasks or training may be provided. You can also check the [contribution page](/en/contribute). All the technical documentation (setup, tools, code organization, guides for each team) is on the [developer website](https://developer.dyingstar-game.com/).
+- You can join the [Discord server](https://discord.gg/K4a2mwwBAM) to chat with contributors and the leads of each team. Tasks or training may be provided. All the technical documentation (setup, tools, code organization, guides for each team) is on the [developer website](https://developer.dyingstar-game.com/).
 
 ### Can the game be played right now?
 

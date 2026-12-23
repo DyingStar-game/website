@@ -58,7 +58,6 @@ DyingStar est un jeu de simulation spatiale, avec un gameplay immersif et un uni
 
 - Vous pouvez rejoindre notre [serveur Discord](https://discord.gg/K4a2mwwBAM) pour échanger avec les contributeurs et les responsables de chaque pôle.  
   Des tâches ou des sessions de formation peuvent être proposées selon votre profil.  
-  Vous pouvez également consulter la page [contribution](/fr/contribute) pour en savoir plus.  
   Toute la documentation technique (installation, outils, organisation du code, guides par métier) est sur le [site développeur](https://developer.dyingstar-game.com/).
 
 ### Peut-on déjà jouer au jeu ?

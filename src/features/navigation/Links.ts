@@ -57,7 +57,10 @@ export const LINKS = {
   },
 
   Project: {
-    Contribute: createLink("/contribute", "Links.Project.Contribute", {}),
+    // Hidden until the contribution workflow is picked up again; the page itself stays reachable.
+    Contribute: createLink("/contribute", "Links.Project.Contribute", {
+      hidden: true,
+    }),
     Play: createLink("/play", "Links.Project.Play"),
     Launcher: createLink(
       "https://github.com/DyingStar-game/launcher/releases/latest",

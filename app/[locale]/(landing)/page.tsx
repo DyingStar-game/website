@@ -64,7 +64,10 @@ const HomePage = async (props: PageProps<"/[locale]">) => {
         titleAs={"h1"}
         action={{
           label: t("CTA.contribute.action"),
-          href: LINKS.Project.Contribute.href(),
+          // The contribute page is hidden for now: the developer docs explain how to start.
+          href: LINKS.Project.DeveloperDocs.href(),
+          target: "_blank",
+          rel: "noopener noreferrer",
         }}
       />
 
