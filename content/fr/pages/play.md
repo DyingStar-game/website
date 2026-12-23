@@ -1,11 +1,12 @@
 ---
 title: "Jouer au jeu"
 metaTitle: "Jouer à DyingStar"
-description: "Téléchargez DyingStar et rejoignez le serveur de test actuellement en ligne. Connexion Discord requise. Suivez le guide d'installation et de mise à jour du launcher."
+description: "Téléchargez DyingStar et rejoignez l'univers en ligne, en alpha depuis décembre 2026. Connexion Discord requise. Suivez le guide d'installation et de mise à jour du launcher."
 keywords:
   - "DyingStar"
   - "télécharger DyingStar"
   - "DyingStar launcher"
+  - "DyingStar alpha"
   - "Universe Testing"
   - "serveur de test DyingStar"
   - "jeu communautaire"
@@ -16,9 +17,10 @@ keywords:
 
 ## État actuel du jeu
 
-DyingStar est actuellement en phase de **développement**. Seul l'environnement **Universe Testing** est en ligne
+DyingStar est en **alpha** depuis le 18 décembre 2026 : le jeu est jouable, mais encore en plein **développement**. Le launcher propose deux univers :
 
-Les données de ce serveur de test sont **temporaires** et **ne représentent pas** l'état final du jeu. Elles peuvent être réinitialisées à tout moment sans préavis.
+- **Universe** : l'univers principal, celui où l'on joue.
+- **Universe Testing** : le serveur de test public, où les nouveautés arrivent en premier. Ses données sont **temporaires** et peuvent être réinitialisées à tout moment sans préavis.
 
 ## Compte Discord obligatoire
 
@@ -26,13 +28,13 @@ Pour vous connecter et jouer, un **compte Discord** est indispensable. C'est la 
 
 > Aucune inscription par e-mail ou compte dédié n'est proposée pour le moment : la connexion se fait exclusivement via **« Se connecter avec Discord »**.
 
-## Social & Lore : contenu indicatif
+## Social et wiki dans le launcher
 
-Les onglets **Social** et **Lore** sont visibles dans le launcher mais **ne sont pas encore intégrés** au jeu. Ils sont présents à titre indicatif pour donner un aperçu de ce qui arrivera plus tard. Leur contenu n'est pas fonctionnel ni définitif.
+L'onglet **Social** du launcher gère vos **amis**, vos **organisations** et vos **demandes** (invitations, candidatures). Le menu du launcher ouvre aussi le **wiki** de l'univers, le site officiel et le Discord.
 
 ## Comment jouer
 
-1. **Ouvrez le launcher** et cliquez sur l'onglet **« Universe Testing »**.
+1. **Ouvrez le launcher** et choisissez l'univers **« Universe »** (ou **« Universe Testing »** pour essayer les nouveautés).
 2. **Connectez-vous avec Discord** en cliquant sur le bouton dédié.
 3. Dans la section **Fichiers du jeu**, choisissez votre **répertoire d'installation** via le champ prévu (bouton _Parcourir_).
 4. Cliquez sur **Télécharger** (ou **Mettre à jour** si le jeu est déjà installé) pour récupérer les fichiers du jeu.

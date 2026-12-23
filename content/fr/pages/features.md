@@ -34,18 +34,33 @@ keywords:
 
 - Canyons
 
-![Canyon à la surface d'une planète|md](/assets/images/features/planet-canyon.png)
+![Canyon à la surface d'une planète|md](/assets/images/features/planet-canyon.jpg)
 
 - Volcans et coulées de lave
 
-![Volcan et coulée de lave|md](/assets/images/features/planet-volcano.png)
+![Volcan et coulée de lave|md](/assets/images/features/planet-volcano.jpg)
 
 - Montagnes
 
-![Relief montagneux à l'horizon|half](/assets/images/features/planet-mountains-relief.png)
+![Relief montagneux à l'horizon|half](/assets/images/features/planet-mountains.jpg)
 ![Camion au pied des montagnes|half](/assets/images/features/planet-mountains-road.png)
 
 - Routes, ponts et tunnels générés automatiquement
+- Météo planétaire : vent, tempêtes et murs de poussière, orages, tourbillons
+
+![Un front de tempête de poussière|half](/assets/images/project/dust-storm-wall.jpg)
+![Un orage de poussière et sa foudre|half](/assets/images/project/dust-storm-lightning.jpg)
+
+## Villages et intérieurs
+
+- Villages miniers ARES posés sur le terrain
+
+![Un village minier vu du ciel|md](/assets/images/features/village-aerial.jpg)
+
+- Maisons-conteneurs où l'on entre et se déplace
+
+![Les maisons-conteneurs d'un village|half](/assets/images/features/village-homes.jpg)
+![L'intérieur d'une maison-conteneur|half](/assets/images/features/interior-container-home.jpg)
 
 ## Atmosphère, ciel et lumière
 
@@ -60,7 +75,7 @@ keywords:
 - Lumière des lunes avec phase, élévation et extinction
 - Terminateur jour/nuit
 
-![Atmosphère d'une planète vue depuis l'orbite|md](/assets/images/features/atmosphere-orbit.png)
+![Atmosphère d'une planète vue depuis l'orbite|md](/assets/images/features/planet-from-orbit.jpg)
 
 ## Station orbitale
 
@@ -86,6 +101,9 @@ keywords:
 - Rotation d'un objet porté à la molette ou librement sur tous les axes
 - Sons de pas par famille de surface, lue dans le matériau
 - EVA
+- Créateur de personnage
+
+![Le créateur de personnage|md](/assets/images/features/character-creator.jpg)
 
 ## Véhicules
 
@@ -100,6 +118,13 @@ keywords:
 - Tableau de bord en écran 3D : vitesse, régime et charge en direct
 - Rétroviseurs et caméra de recul
 - Moteurs T1 physicalisés : les performances sont dérivées des moteurs installés
+
+![Un camion et son module moteur T1|md](/assets/images/features/truck-engine-t1.jpg)
+
+- Dégâts et déformation : la carrosserie s'enfonce et s'abîme au choc
+
+![Deux camions accidentés, carrosserie enfoncée|md](/assets/images/features/truck-crash-damage.jpg)
+
 - Suspension répliquée
 - Sons de pneus par surface
 
@@ -127,6 +152,11 @@ keywords:
 
 ## Interface, réglages et multilingue
 
+- DataPad au poignet : accueil, profil, économie, propriétés, missions, navigation, social
+- Missions ARES, dont la réparation des infrastructures des villages
+
+![La carte de navigation du DataPad|md](/assets/images/features/datapad-navigation.jpg)
+
 - Menu « Scène »
 
 ![Menu principal sur sa scène 3D|md](/assets/images/features/menu-scene.png)
@@ -141,7 +171,7 @@ keywords:
 - VOIP de proximité
 - Launcher du jeu : univers Live et univers de test
 
-![Launcher DyingStar|md](/assets/images/features/launcher.png)
+![Launcher DyingStar|md](/assets/images/features/launcher.jpg)
 
 ## Qualité de code
 
@@ -159,3 +189,14 @@ keywords:
 - Plugin éditeur Godot d'import/export des props serveur
 - Plugin éditeur Blender pour la gestion de la bibliothèque PBR partagée
 - Enregistreur vidéo en jeu (touche F6)
+- Avon : bac à sable de level design en jeu, où l'on construit ensemble et en direct
+
+![L'outil de construction d'Avon|md](/assets/images/features/avon-level-design.jpg)
+
+- Nova : le panneau de l'éditeur Godot qui habille les biomes d'une planète
+
+![Le panneau Nova dans l'éditeur Godot|md](/assets/images/features/nova-editor.jpg)
+
+- Asset TurnTable : chaque modèle 3D vérifié dans la lumière du jeu avant d'y entrer
+
+![Un camion dans l'Asset TurnTable|md](/assets/images/features/asset-turntable.jpg)

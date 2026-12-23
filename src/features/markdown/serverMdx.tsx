@@ -1,5 +1,7 @@
+import { MdxCarousel } from "@components/DS/carousel/mdxCarousel";
 import { rehypePlugins, remarkPlugins } from "@feat/markdown/markdown.config";
 import { MdxImage } from "@feat/markdown/mdxImage";
+import { MdxLink } from "@feat/markdown/mdxLink";
 import { cn } from "@lib/utils";
 import type { MDXComponents } from "next-mdx-remote-client/rsc";
 import { MDXRemote } from "next-mdx-remote-client/rsc";
@@ -12,6 +14,9 @@ type ServerMdxProps = {
 const MdxComponent: MDXComponents = {
   // ![alt](src), ![alt|md](src) or ![alt|sm](src)
   img: MdxImage,
+  a: MdxLink,
+  // <Carousel> around markdown images
+  Carousel: MdxCarousel,
 };
 
 export const ServerMdx = (props: ServerMdxProps) => {

@@ -215,6 +215,38 @@ const getDevReleases = (releases: RawRelease[], version: string) =>
       b.version.localeCompare(a.version, undefined, { numeric: true }),
     );
 
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+/**
+ * The stable release a dev build ships in: the first stable release of the same version core
+ * (`0.1.0-alpha.1` and `0.1.0` both gather the `0.1.0-dev.…` builds) published on the build's day
+ * or later. A pre-release such as `0.1.0-alpha.2` thus gets the builds made since `0.1.0-alpha.1`,
+ * and none twice. A build newer than every stable release belongs to none yet.
+ */
+const getStableOfBuild = (build: RawRelease, stable: RawRelease[]) => {
+  const core = getVersionCore(build.version);
+  const builtAt = getBuildTime(build.version);
+
+  return stable
+    .filter((release) => getVersionCore(release.version) === core)
+    .sort((a, b) => new Date(a.date).getTime() - new Date(b.date).getTime())
+    .find(
+      (release) =>
+        !builtAt ||
+        builtAt.getTime() < new Date(release.date).getTime() + DAY_MS,
+    );
+};
+
+/** Dev releases shipped in the stable `release`, with entries, newest build first */
+const getShippedDevReleases = (
+  releases: RawRelease[],
+  stable: RawRelease[],
+  release: RawRelease,
+) =>
+  getDevReleases(releases, getVersionCore(release.version)).filter(
+    (build) => getStableOfBuild(build, stable) === release,
+  );
+
 const getFingerprint = (data: unknown) =>
   createHash("sha1").update(JSON.stringify(data)).digest("hex").slice(0, 12);
 
@@ -283,7 +315,7 @@ export const getChangelog = async (
     const shownStable = stable
       .map((release) => ({
         release,
-        devs: getDevReleases(component.releases, release.version),
+        devs: getShippedDevReleases(component.releases, stable, release),
       }))
       .filter(
         ({ release, devs }) => hasEntries(release.entries) || devs.length,

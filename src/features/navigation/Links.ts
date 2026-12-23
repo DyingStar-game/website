@@ -57,7 +57,10 @@ export const LINKS = {
   },
 
   Project: {
-    Contribute: createLink("/contribute", "Links.Project.Contribute", {}),
+    // Hidden until the contribution workflow is picked up again; the page itself stays reachable.
+    Contribute: createLink("/contribute", "Links.Project.Contribute", {
+      hidden: true,
+    }),
     Play: createLink("/play", "Links.Project.Play"),
     Launcher: createLink(
       "https://github.com/DyingStar-game/launcher/releases/latest",
@@ -72,6 +75,12 @@ export const LINKS = {
       false,
     ),
     Changelog: createLink("/changelog", "Links.Project.Changelog"),
+    DeveloperDocs: createLink(
+      "https://developer.dyingstar-game.com/",
+      "Links.Project.DeveloperDocs",
+      { target: "_blank" },
+      false,
+    ),
     Features: createLink("/features", "Links.Project.Features"),
     Roadmap: createLink("/roadmap", "Roadmap", { disabled: true }, false),
     Project: createLink("/project", "Links.Project.Project", {}, false),

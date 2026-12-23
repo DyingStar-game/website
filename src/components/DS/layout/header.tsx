@@ -34,7 +34,7 @@ export const Header = () => {
         <>
           <NavLink link={LINKS.Project.Project} size={size} />
           <NavLink link={LINKS.Project.Features} size={size} />
-          <NavLink link={LINKS.Project.Contribute} size={size} />
+          <NavLink link={LINKS.Project.DeveloperDocs} size={size} />
         </>
       }
       end={

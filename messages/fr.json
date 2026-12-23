@@ -1,4 +1,10 @@
 {
+  "Carousel": {
+    "goTo": "Image {index} sur {count}",
+    "label": "Images du jeu",
+    "next": "Image suivante",
+    "previous": "Image précédente"
+  },
   "Changelog": {
     "Channel": {
       "release": "Universe",
@@ -140,6 +146,7 @@
     "Project": {
       "Changelog": "Changelog",
       "Contribute": "Contribuer",
+      "DeveloperDocs": "Wiki",
       "Features": "Fonctionnalités",
       "Launcher": "Launcher",
       "Play": "Jouer",

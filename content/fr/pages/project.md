@@ -20,6 +20,21 @@ keywords:
 
 ## Le projet
 
+<Carousel align="left">
+![Un plateau de corindon, entaillé par une crevasse](/assets/images/project/corundum-plateau.jpg)
+![Rochers au soleil couchant](/assets/images/project/rocks-at-sunset.png)
+![Le désert de pierre](/assets/images/project/stone-desert.jpg)
+![Les massifs sombres](/assets/images/project/dark-massifs.jpg)
+![Les falaises de rive au-dessus d'une mer de poussière](/assets/images/project/shore-cliffs.jpg)
+![Le lever de l'étoile vu depuis l'orbite](/assets/images/features/atmosphere-orbit.png)
+![Une station en orbite](/assets/images/features/orbital-station.png)
+![Une éruption volcanique](/assets/images/project/volcano-eruption.jpg)
+![Un front de tempête de poussière](/assets/images/project/dust-storm-wall.jpg)
+![Un orage de poussière et sa foudre](/assets/images/project/dust-storm-lightning.jpg)
+![Le parc d'éoliennes au crépuscule](/assets/images/project/wind-farm-at-dusk.jpg)
+![Le camion au dépôt ARES](/assets/images/project/truck-ares-depot.jpg)
+</Carousel>
+
 Nous, joueurs, rêveurs et explorateurs de l'espace, nous unissons pour créer quelque chose d'unique:
 **le premier jeu de simulation spatiale, créé par la communauté, pour la communauté.**
 
@@ -33,6 +48,8 @@ Un univers fait de passion, de talent et de collaboration.
 
 Notre objectif: créer, ensemble, le jeu spatial ultime, un monde ouvert, vivant et évolutif, construit collectivement sur les principes de l'open source, de la démocratie participative et de l'intégrité artistique.
 
+<div className="clear-both" />
+
 ## Description du jeu
 
 DyingStar est un jeu de simulation spatiale, avec un gameplay immersif et un univers narratif.
@@ -41,7 +58,7 @@ DyingStar est un jeu de simulation spatiale, avec un gameplay immersif et un uni
 
 ### Quel moteur de jeu utilisez-vous ?
 
-- Nous utilisons actuellement la version 4.6 du moteur [Godot](https://godotengine.org/). Ce moteur est open-source, accessible à tous, et dispose d’une documentation de qualité. Nous utilisons une version recompilées en double précision.
+- Nous utilisons actuellement la version 4.8 du moteur [Godot](https://godotengine.org/). Ce moteur est open-source, accessible à tous, et dispose d’une documentation de qualité. Nous utilisons une version recompilée par nos soins en double précision, avec nos propres correctifs.
 
 ### Pourquoi ne pas utiliser Unity ou Unreal Engine ?
 
@@ -58,9 +75,9 @@ DyingStar est un jeu de simulation spatiale, avec un gameplay immersif et un uni
 
 - Vous pouvez rejoindre notre [serveur Discord](https://discord.gg/K4a2mwwBAM) pour échanger avec les contributeurs et les responsables de chaque pôle.  
   Des tâches ou des sessions de formation peuvent être proposées selon votre profil.  
-  Vous pouvez également consulter la page [contribution](/fr/contribute) pour en savoir plus.
+  Toute la documentation technique (installation, outils, organisation du code, guides par métier) est sur le [site développeur](https://developer.dyingstar-game.com/).
 
 ### Peut-on déjà jouer au jeu ?
 
-- Le jeu n'est pas prêt pour la production. Depuis juin 2026, les serveurs de tests sont en ligne et vous pouvez jouer (on utilise le launcher pour ça). Nous organisons régulièrement des grosses sessions de test afin d’évaluer nos technologies et notre contenu.  
-  Ces sessions sont annoncées sur le [serveur Discord](https://discord.gg/K4a2mwwBAM) ainsi que dans les actualités du projet.
+- Oui. Depuis le 18 décembre 2026, le jeu est en ligne en version **alpha** sur l'univers **Universe** : on y joue avec le [launcher](/fr/play). Le jeu reste en plein développement, il évolue (et casse parfois) d'une version à l'autre.  
+  L'univers **Universe Testing** sert à essayer les nouveautés avant leur arrivée sur Universe. Nous y organisons régulièrement des grosses sessions de test, annoncées sur le [serveur Discord](https://discord.gg/K4a2mwwBAM) ainsi que dans les actualités du projet.

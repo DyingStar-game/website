@@ -1,11 +1,12 @@
 ---
 title: "Play game"
 metaTitle: "Play DyingStar"
-description: "Download DyingStar and join the currently online test server. Discord login required. Follow the launcher's installation and update guide."
+description: "Download DyingStar and join the online universe, in alpha since December 2026. Discord login required. Follow the launcher's installation and update guide."
 keywords:
   - "DyingStar"
   - "download DyingStar"
   - "DyingStar launcher"
+  - "DyingStar alpha"
   - "Universe Testing"
   - "DyingStar test server"
   - "community game"
@@ -16,9 +17,10 @@ keywords:
 
 ## Current status of the game
 
-DyingStar is currently in **development**. Only the **Universe Testing** environment is online.
+DyingStar has been in **alpha** since December 18, 2026: the game is playable, but still in active **development**. The launcher offers two universes:
 
-Data on this test server is **temporary** and **does not reflect** the final state of the game. It may be reset at any time without notice.
+- **Universe**: the main universe, where you play.
+- **Universe Testing**: the public test server, where new features land first. Its data is **temporary** and may be reset at any time without notice.
 
 ## Discord account required
 
@@ -26,13 +28,13 @@ To log in and play, a **Discord account** is required. It is currently the only 
 
 > No email sign-up or dedicated account is offered at this time: logging in is done exclusively via **"Login with Discord"**.
 
-## Social & Lore: for reference only
+## Social and wiki in the launcher
 
-The **Social** and **Lore** tabs are visible in the launcher but **are not yet integrated** into the game. They are shown for reference, to give a preview of what's to come. Their content is not functional or final.
+The launcher's **Social** tab manages your **friends**, your **organizations** and your **requests** (invitations, applications). The launcher menu also opens the universe **wiki**, the official website and the Discord.
 
 ## How to play
 
-1. **Open the launcher** and click the **"Universe Testing"** tab.
+1. **Open the launcher** and pick the **"Universe"** universe (or **"Universe Testing"** to try new features).
 2. **Log in with Discord** by clicking the dedicated button.
 3. In the **Game Files** section, choose your **installation directory** using the field provided (_Browse_ button).
 4. Click **Download** (or **Update** if the game is already installed) to get the game files.
